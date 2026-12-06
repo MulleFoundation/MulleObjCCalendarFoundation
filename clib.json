@@ -32,12 +32,7 @@
       "src/_MulleJulianCalendar.m"
    ],
    "dependencies" : {
-      "MulleFoundation/MulleObjCOSBaseFoundation": "*",
-      "MulleFoundation/MulleObjCPosixFoundation": "*",
-      "MulleFoundation/MulleObjCBSDFoundation": "*",
-      "MulleFoundation/MulleObjCDarwinFoundation": "*",
-      "MulleFoundation/MulleObjCLinuxFoundation": "*",
-      "MulleFoundation/MulleObjCWindowsFoundation": "*",
+      "MulleFoundation/MulleObjCOSFoundation": "*",
       "mulle-objc/mulle-objc-tools": "*"
    }
 }

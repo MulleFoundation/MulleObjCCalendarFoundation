@@ -14,45 +14,11 @@
    dependencies =
    (
       {
+         description="💻 Platform-dependent classes and categories like NSTask, NSPipe";
          domain="github";
-         name="MulleObjCOSBaseFoundation";
-         repo="MulleObjCOSBaseFoundation";
-         url="https://github.com/MulleFoundation/MulleObjCOSBaseFoundation";
-         user="MulleFoundation";
-      },
-      {
-         domain="github";
-         name="MulleObjCPosixFoundation";
-         repo="MulleObjCPosixFoundation";
-         url="https://github.com/MulleFoundation/MulleObjCPosixFoundation";
-         user="MulleFoundation";
-      },
-      {
-         domain="github";
-         name="MulleObjCBSDFoundation";
-         repo="MulleObjCBSDFoundation";
-         url="https://github.com/MulleFoundation/MulleObjCBSDFoundation";
-         user="MulleFoundation";
-      },
-      {
-         domain="github";
-         name="MulleObjCDarwinFoundation";
-         repo="MulleObjCDarwinFoundation";
-         url="https://github.com/MulleFoundation/MulleObjCDarwinFoundation";
-         user="MulleFoundation";
-      },
-      {
-         domain="github";
-         name="MulleObjCLinuxFoundation";
-         repo="MulleObjCLinuxFoundation";
-         url="https://github.com/MulleFoundation/MulleObjCLinuxFoundation";
-         user="MulleFoundation";
-      },
-      {
-         domain="github";
-         name="MulleObjCWindowsFoundation";
-         repo="MulleObjCWindowsFoundation";
-         url="https://github.com/MulleFoundation/MulleObjCWindowsFoundation";
+         name="MulleObjCOSFoundation";
+         repo="MulleObjCOSFoundation";
+         url="https://github.com/MulleFoundation/MulleObjCOSFoundation";
          user="MulleFoundation";
       },
       {

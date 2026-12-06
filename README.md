@@ -30,12 +30,7 @@ Adds a Gregorian and a Julian `NSCalendar` to the [MulleFoundation](//github.com
 
 |   Requirement         | Release Version  | Description
 |-----------------------|------------------|---------------
-| [MulleObjCOSBaseFoundation](https://github.com/MulleFoundation/MulleObjCOSBaseFoundation) | ![Mulle kybernetiK tag](https://img.shields.io/github/tag/MulleFoundation/MulleObjCOSBaseFoundation.svg) [![Build Status](https://github.com/MulleFoundation/MulleObjCOSBaseFoundation/workflows/CI/badge.svg?branch=release)](https://github.com/MulleFoundation/MulleObjCOSBaseFoundation/actions/workflows/mulle-sde-ci.yml) | 
-| [MulleObjCPosixFoundation](https://github.com/MulleFoundation/MulleObjCPosixFoundation) | ![Mulle kybernetiK tag](https://img.shields.io/github/tag/MulleFoundation/MulleObjCPosixFoundation.svg) [![Build Status](https://github.com/MulleFoundation/MulleObjCPosixFoundation/workflows/CI/badge.svg?branch=release)](https://github.com/MulleFoundation/MulleObjCPosixFoundation/actions/workflows/mulle-sde-ci.yml) | 
-| [MulleObjCBSDFoundation](https://github.com/MulleFoundation/MulleObjCBSDFoundation) | ![Mulle kybernetiK tag](https://img.shields.io/github/tag/MulleFoundation/MulleObjCBSDFoundation.svg) [![Build Status](https://github.com/MulleFoundation/MulleObjCBSDFoundation/workflows/CI/badge.svg?branch=release)](https://github.com/MulleFoundation/MulleObjCBSDFoundation/actions/workflows/mulle-sde-ci.yml) | 
-| [MulleObjCDarwinFoundation](https://github.com/MulleFoundation/MulleObjCDarwinFoundation) | ![Mulle kybernetiK tag](https://img.shields.io/github/tag/MulleFoundation/MulleObjCDarwinFoundation.svg) [![Build Status](https://github.com/MulleFoundation/MulleObjCDarwinFoundation/workflows/CI/badge.svg?branch=release)](https://github.com/MulleFoundation/MulleObjCDarwinFoundation/actions/workflows/mulle-sde-ci.yml) | 
-| [MulleObjCLinuxFoundation](https://github.com/MulleFoundation/MulleObjCLinuxFoundation) | ![Mulle kybernetiK tag](https://img.shields.io/github/tag/MulleFoundation/MulleObjCLinuxFoundation.svg) [![Build Status](https://github.com/MulleFoundation/MulleObjCLinuxFoundation/workflows/CI/badge.svg?branch=release)](https://github.com/MulleFoundation/MulleObjCLinuxFoundation/actions/workflows/mulle-sde-ci.yml) | 
-| [MulleObjCWindowsFoundation](https://github.com/MulleFoundation/MulleObjCWindowsFoundation) | ![Mulle kybernetiK tag](https://img.shields.io/github/tag/MulleFoundation/MulleObjCWindowsFoundation.svg) [![Build Status](https://github.com/MulleFoundation/MulleObjCWindowsFoundation/workflows/CI/badge.svg?branch=release)](https://github.com/MulleFoundation/MulleObjCWindowsFoundation/actions/workflows/mulle-sde-ci.yml) | 
+| [MulleObjCOSFoundation](https://github.com/MulleFoundation/MulleObjCOSFoundation) | ![Mulle kybernetiK tag](https://img.shields.io/github/tag/MulleFoundation/MulleObjCOSFoundation.svg) [![Build Status](https://github.com/MulleFoundation/MulleObjCOSFoundation/workflows/CI/badge.svg?branch=release)](https://github.com/MulleFoundation/MulleObjCOSFoundation/actions/workflows/mulle-sde-ci.yml) | 💻 Platform-dependent classes and categories like NSTask, NSPipe
 | [mulle-objc-tools](https://github.com/mulle-objc/mulle-objc-tools) | ![Mulle kybernetiK tag](https://img.shields.io/github/tag/mulle-objc/mulle-objc-tools.svg) [![Build Status](https://github.com/mulle-objc/mulle-objc-tools/workflows/CI/badge.svg?branch=release)](https://github.com/mulle-objc/mulle-objc-tools/actions/workflows/mulle-sde-ci.yml) | 📒 Lists mulle-objc runtime information contained in executables.
 
 ### You are here
@@ -44,7 +39,7 @@ Adds a Gregorian and a Julian `NSCalendar` to the [MulleFoundation](//github.com
 
 ## Add
 
-Use [mulle-sde](//github.com/mulle-sde) to add MulleObjCCalendarFoundation to your project:
+Use [mulle-sde](https://mulle-sde.github.io/) to add MulleObjCCalendarFoundation to your project:
 
 ``` sh
 mulle-sde add github:MulleFoundation/MulleObjCCalendarFoundation
@@ -52,7 +47,7 @@ mulle-sde add github:MulleFoundation/MulleObjCCalendarFoundation
 
 ## Install
 
-Use [mulle-sde](//github.com/mulle-sde) to build and install MulleObjCCalendarFoundation and all dependencies:
+Use [mulle-sde](https://mulle-sde.github.io/) to build and install MulleObjCCalendarFoundation and all dependencies:
 
 ``` sh
 mulle-sde install --prefix /usr/local \
@@ -65,12 +60,7 @@ Install the requirements:
 
 | Requirements                                 | Description
 |----------------------------------------------|-----------------------
-| [MulleObjCOSBaseFoundation](https://github.com/MulleFoundation/MulleObjCOSBaseFoundation)             | 
-| [MulleObjCPosixFoundation](https://github.com/MulleFoundation/MulleObjCPosixFoundation)             | 
-| [MulleObjCBSDFoundation](https://github.com/MulleFoundation/MulleObjCBSDFoundation)             | 
-| [MulleObjCDarwinFoundation](https://github.com/MulleFoundation/MulleObjCDarwinFoundation)             | 
-| [MulleObjCLinuxFoundation](https://github.com/MulleFoundation/MulleObjCLinuxFoundation)             | 
-| [MulleObjCWindowsFoundation](https://github.com/MulleFoundation/MulleObjCWindowsFoundation)             | 
+| [MulleObjCOSFoundation](https://github.com/MulleFoundation/MulleObjCOSFoundation)             | 💻 Platform-dependent classes and categories like NSTask, NSPipe
 | [mulle-objc-tools](https://github.com/mulle-objc/mulle-objc-tools)             | 📒 Lists mulle-objc runtime information contained in executables.
 
 Download the latest [tar](https://github.com/MulleFoundation/MulleObjCCalendarFoundation/archive/refs/tags/latest.tar.gz) or [zip](https://github.com/MulleFoundation/MulleObjCCalendarFoundation/archive/refs/tags/latest.zip) archive and unpack it.
