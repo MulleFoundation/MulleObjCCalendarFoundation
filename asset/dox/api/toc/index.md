@@ -328,7 +328,7 @@ Standalone helpers:
 Version macros and accessors:
 
 ```c
-#define MULLE_OBJC_CALENDAR_FOUNDATION_VERSION  ((0UL << 20) | (21 << 8) | 6)
+#define MULLE_OBJC_CALENDAR_FOUNDATION_VERSION  ((0UL << 20) | (21 << 8) | 7)
 
 static inline unsigned int   MulleObjCCalendarFoundation_get_version_major( void);
 static inline unsigned int   MulleObjCCalendarFoundation_get_version_minor( void);
@@ -593,17 +593,10 @@ int  main( void)
 
 Direct `mulle-sde` dependencies (from `.mulle/etc/sourcetree/config`):
 
-- `MulleObjCOSBaseFoundation` — platform-independent base classes/categories;
-  provides the `NSTimeZone`, `NSLocale` infrastructure this library builds on.
-- `MulleObjCPosixFoundation` — POSIX platform layer (`no-platform-windows`).
-- `MulleObjCBSDFoundation` — BSD platform layer (`no-header`, selected per
-  platform).
-- `MulleObjCDarwinFoundation` — Darwin platform layer (`no-header`,
-  `only-platform-darwin`).
-- `MulleObjCLinuxFoundation` — Linux/Android platform layer (`no-header`,
-  `only-platform-linux`, `only-platform-android`).
-- `MulleObjCWindowsFoundation` — Windows platform layer (`only-platform-mingw`,
-  `only-platform-windows`).
+- `MulleObjCOSFoundation` — platform-independent base classes/categories plus
+  the per-platform POSIX/BSD/Darwin/Linux/Windows layers; provides the
+  `NSTimeZone`, `NSLocale` infrastructure this library builds on
+  (`no-singlephase`).
 - `mulle-objc-list` — runtime metadata only (`no-import`, `no-header`,
   `no-link`).
 
@@ -611,4 +604,4 @@ Types used by the public API (`NSDate`, `NSTimeInterval`, `NSRange`,
 `NSTimeZone`, `NSLocale`, `NSString`, `NSMapTable`, ...) come transitively from
 the `MulleFoundation` Objective-C stack (e.g. `MulleObjCTimeFoundation`,
 `MulleObjCValueFoundation`, `MulleObjCStandardFoundation`) via
-`MulleObjCOSBaseFoundation`.
+`MulleObjCOSFoundation`.

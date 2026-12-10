@@ -1,6 +1,6 @@
 cmake_minimum_required( VERSION 3.13...99.99)
 
-project( MulleObjCCalendarFoundation VERSION 0.21.6 LANGUAGES C)
+project( MulleObjCCalendarFoundation VERSION 0.21.7 LANGUAGES C)
 
 
 

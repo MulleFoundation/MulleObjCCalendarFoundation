@@ -35,6 +35,24 @@ export MULLE_OBJC_BSD_FOUNDATION_BRANCH="prerelease"
 
 
 #
+# MulleObjCBundleFoundation nodetype: ${MULLE_OBJC_BUNDLE_FOUNDATION_NODETYPE:-tar}
+#
+export MULLE_OBJC_BUNDLE_FOUNDATION_NODETYPE="git"
+
+
+#
+# MulleObjCBundleFoundation url: ${MULLE_OBJC_BUNDLE_FOUNDATION_URL:-https://github.com/MulleFoundation/MulleObjCBundleFoundation/archive/${MULLE_TAG}.tar.gz}
+#
+export MULLE_OBJC_BUNDLE_FOUNDATION_URL="https://github.com/MulleFoundation/MulleObjCBundleFoundation.git"
+
+
+#
+# MulleObjCBundleFoundation branch: ${MULLE_OBJC_BUNDLE_FOUNDATION_BRANCH}
+#
+export MULLE_OBJC_BUNDLE_FOUNDATION_BRANCH="prerelease"
+
+
+#
 # MulleObjCCalendarFoundation nodetype: ${MULLE_OBJC_CALENDAR_FOUNDATION_NODETYPE:-tar}
 #
 export MULLE_OBJC_CALENDAR_FOUNDATION_NODETYPE="git"
@@ -89,6 +107,24 @@ export MULLE_OBJC_DARWIN_FOUNDATION_BRANCH="prerelease"
 
 
 #
+# MulleObjCFreeBSDFoundation nodetype: ${MULLE_OBJC_FREE_BSD_FOUNDATION_NODETYPE:-tar}
+#
+export MULLE_OBJC_FREE_BSD_FOUNDATION_NODETYPE="git"
+
+
+#
+# MulleObjCFreeBSDFoundation url: ${MULLE_OBJC_FREE_BSD_FOUNDATION_URL:-https://github.com/MulleFoundation/MulleObjCFreeBSDFoundation/archive/${MULLE_TAG}.tar.gz}
+#
+export MULLE_OBJC_FREE_BSD_FOUNDATION_URL="https://github.com/MulleFoundation/MulleObjCFreeBSDFoundation.git"
+
+
+#
+# MulleObjCFreeBSDFoundation branch: ${MULLE_OBJC_FREE_BSD_FOUNDATION_BRANCH}
+#
+export MULLE_OBJC_FREE_BSD_FOUNDATION_BRANCH="prerelease"
+
+
+#
 # MulleObjCLinuxFoundation nodetype: ${MULLE_OBJC_LINUX_FOUNDATION_NODETYPE:-tar}
 #
 export MULLE_OBJC_LINUX_FOUNDATION_NODETYPE="git"
@@ -122,6 +158,24 @@ export MULLE_OBJC_OS_BASE_FOUNDATION_URL="https://github.com/MulleFoundation/Mul
 # MulleObjCOSBaseFoundation branch: ${MULLE_OBJC_OS_BASE_FOUNDATION_BRANCH}
 #
 export MULLE_OBJC_OS_BASE_FOUNDATION_BRANCH="prerelease"
+
+
+#
+# MulleObjCOSFoundation nodetype: ${MULLE_OBJC_OS_FOUNDATION_NODETYPE:-tar}
+#
+export MULLE_OBJC_OS_FOUNDATION_NODETYPE="git"
+
+
+#
+# MulleObjCOSFoundation url: ${MULLE_OBJC_OS_FOUNDATION_URL:-https://github.com/MulleFoundation/MulleObjCOSFoundation/archive/${MULLE_TAG}.tar.gz}
+#
+export MULLE_OBJC_OS_FOUNDATION_URL="https://github.com/MulleFoundation/MulleObjCOSFoundation.git"
+
+
+#
+# MulleObjCOSFoundation branch: ${MULLE_OBJC_OS_FOUNDATION_BRANCH}
+#
+export MULLE_OBJC_OS_FOUNDATION_BRANCH="prerelease"
 
 
 #
@@ -266,24 +320,6 @@ export DLFCN__WIN32_URL="https://github.com/mulle-core/dlfcn-win32.git"
 # dlfcn-win32 branch: ${DLFCN__WIN32_BRANCH}
 #
 export DLFCN__WIN32_BRANCH="prerelease"
-
-
-#
-# libbacktrace nodetype: ${LIBBACKTRACE_NODETYPE:-tar}
-#
-export LIBBACKTRACE_NODETYPE="git"
-
-
-#
-# libbacktrace url: ${LIBBACKTRACE_URL:-https://github.com/mulle-core/libbacktrace/archive/${MULLE_TAG}.tar.gz}
-#
-export LIBBACKTRACE_URL="https://github.com/mulle-core/libbacktrace.git"
-
-
-#
-# libbacktrace branch: ${LIBBACKTRACE_BRANCH}
-#
-export LIBBACKTRACE_BRANCH="prerelease"
 
 
 #

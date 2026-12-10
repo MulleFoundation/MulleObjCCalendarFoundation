@@ -1,3 +1,16 @@
+### 0.21.7
+
+
+
+* MulleObjCOSBaseFoundation and MulleObjCPosixFoundation are replaced by the single MulleObjCOSFoundation dependency
+* public header import now exposes ``<MulleObjCOSFoundation/MulleObjCOSFoundation.h>``
+
+
+
+* replace the mandatory-first-steps boilerplate with a situation → command table
+* document mulle-c and mulle-objc style, memory, and build-file conventions
+* clarify that test/ is a separate mulle-sde project needing its own craft/run
+
 ### 0.21.6
 
 

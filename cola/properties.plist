@@ -10,6 +10,7 @@
       repo="MulleObjCCalendarFoundation";
       homepage="https://github.com/MulleFoundation/MulleObjCCalendarFoundation";
       license="BSD-3-Clause";
+      version="0.21.7";
    };
    dependencies =
    (
