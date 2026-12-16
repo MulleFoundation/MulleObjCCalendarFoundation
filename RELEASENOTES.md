@@ -3,6 +3,7 @@
 
 
 
+
 * MulleObjCOSBaseFoundation and MulleObjCPosixFoundation are replaced by the single MulleObjCOSFoundation dependency
 * public header import now exposes ``<MulleObjCOSFoundation/MulleObjCOSFoundation.h>``
 
